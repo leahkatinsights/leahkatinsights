@@ -10,7 +10,6 @@ I run ecommerce for a wellness brand, I'm finishing an MBA in data analytics wit
 
 | | Project | What it does | Built with |
 |:--|:--|:--|:--|
-| 3 | [Lululemon DCF Valuation Pipeline](https://github.com/leahkatinsights/lululemon-dcf-pipeline) | SEC EDGAR XBRL to bronze / silver / gold, SQL window functions, a 5-year DCF with bear / base / bull scenarios, and a reverse DCF that backs out what the market is pricing in | Python, DuckDB, Parquet, scipy |
 | 1 | [Stock Market Analytics Lakehouse](https://github.com/leahkatinsights/stock-analytics-lakehouse) | Yahoo Finance to S3, an S3-triggered Lambda that summarizes new files through AWS Bedrock, Delta Lake and SQL trend analytics on Databricks | AWS S3, Lambda, Bedrock, Databricks |
 | 2 | [Customer Lifetime Value Model](https://github.com/leahkatinsights/customer-lifetime-value-model) | 65k synthetic golf-retail transactions to RFM features in SQL, then BG/NBD and Gamma-Gamma models for 12-month revenue per customer, on a Delta pipeline | Databricks, Delta Lake, SQL, lifetimes |
 | 4 | [Multi-Channel Reorder Forecasting System](https://github.com/leahkatinsights/reorder-forecasting-system) | Recency-weighted velocity model and a five-state reorder engine that turns Shopify and Square sales history into a daily purchase-order queue | Streamlit, Postgres, Shopify and Square APIs |
