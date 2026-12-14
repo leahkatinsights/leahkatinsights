@@ -32,5 +32,5 @@ Certification in Hotel Industry Analytics (CHIA), CoStar Group · [AWS Machine L
 ## Now
 
 - MBA, Spring 2027: Data Analytics Concentration, Finance & Accounting Specialization
-- Next up on the portfolio: Vail Resorts Monte Carlo, Yankees cost-per-win, Augusta analytics
-- Currently learning and prepping for AWS Solutions Architect
+- Next up on the portfolio: Vail Resorts Monte Carlo and Portfolio Risk and Return Study
+- Currently learning and prepping for CMA Certified Management Accountant
