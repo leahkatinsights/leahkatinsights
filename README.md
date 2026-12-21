@@ -1,8 +1,8 @@
-<img src="banner.png" alt="Leah Hall. Turning complex data into winning strategies." width="100%">
+<img src="banner.png" alt="Leah Hall. Data-driven business development for lasting growth." width="100%">
 
 I bring the data in, build the analytics, and turn it into strategy.
 
-I run ecommerce for a wellness brand, I'm finishing an MBA in data analytics with a finance and accounting specialization, and I'm a sports fanatic at heart. The projects here are how I'm moving toward finance: real cloud infrastructure, real data, and an answer at the end.
+I spent twenty years in ecommerce, the past two in wellness and healthcare. Now I work in data-driven business development with a finance focus: FP&A, forecasting, and financial modeling, built in Python, SQL, Databricks, and AWS. I'm finishing an MBA in data analytics with a finance and accounting specialization, and I'm studying for the CMA. The projects here use real cloud infrastructure and real data, and each one ends with an answer.
 
 **[leahkatinsights.com](https://leahkatinsights.com)** · [LinkedIn](https://www.linkedin.com/in/leah-hall/) · [leah@leahkatinsights.com](mailto:leah@leahkatinsights.com)
 
